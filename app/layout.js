@@ -6,7 +6,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import MotionRoot from '@/components/MotionRoot';
 import PlaneCursor from '@/components/PlaneCursor';
-import { AnnouncementBar, WhatsAppFloat } from '@/components/SiteExtras';
+import { WhatsAppFloat } from '@/components/SiteExtras';
 import { site } from '@/lib/site';
 
 const outfit = Outfit({
@@ -62,7 +62,6 @@ export default function RootLayout({ children }) {
         </div>
         <div className="page-grid" aria-hidden="true" />
         <span id="top" />
-        <AnnouncementBar />
         <Header />
         <main id="main">{children}</main>
         <Footer />

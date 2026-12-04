@@ -319,72 +319,6 @@
   transition: color 0.25s, border-color 0.25s, background 0.25s, transform 0.25s var(--ease), translate 0.2s var(--ease);
 }
 
-/* ---------- Announcement bar ---------- */
-
-.announce {
-  position: relative;
-  z-index: 101;
-  border-bottom: 1px solid var(--line);
-  background: linear-gradient(90deg, rgba(31, 107, 255, 0.2), rgba(0, 216, 240, 0.1), rgba(31, 107, 255, 0.2));
-  background-size: 200% 100%;
-  animation: announce-flow 12s linear infinite;
-  font-size: 13.5px;
-}
-
-@keyframes announce-flow {
-  to {
-    background-position: 200% 0;
-  }
-}
-
-.announce-inner {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  min-height: 40px;
-  padding-right: 32px;
-  position: relative;
-  text-align: center;
-}
-
-.announce-pill {
-  flex: none;
-  padding: 2px 9px;
-  border-radius: 999px;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  color: #021016;
-  background: var(--cyan);
-}
-
-.announce-text {
-  color: var(--ink);
-}
-
-.announce-text a {
-  color: var(--cyan);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.announce-close {
-  position: absolute;
-  right: 0;
-  top: 50%;
-  translate: 0 -50%;
-  display: grid;
-  place-items: center;
-  width: 28px;
-  height: 28px;
-  color: var(--muted);
-}
-
-.announce-close:hover {
-  color: var(--ink);
-}
-
 /* ---------- WhatsApp button ---------- */
 
 .wa-float {
@@ -1721,12 +1655,6 @@ html.plane-cursor .quote-chips label {
 
   .showcase-badge {
     right: 8px;
-  }
-
-  .announce-inner {
-    justify-content: flex-start;
-    text-align: left;
-    font-size: 12.5px;
   }
 
   .wa-float {
