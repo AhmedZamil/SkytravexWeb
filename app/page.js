@@ -1,5 +1,5 @@
 import Hero from '@/components/Hero';
-import Problem from '@/components/Problem';
+import Ecosystem from '@/components/Ecosystem';
 import Modules from '@/components/Modules';
 import SearchDemo from '@/components/SearchDemo';
 import Portals from '@/components/Portals';
@@ -18,7 +18,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <Problem />
+      <Ecosystem />
       <Modules />
       <SearchDemo />
       <Portals />
