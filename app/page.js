@@ -11,7 +11,7 @@ import Integrations from '@/components/Integrations';
 import LaunchPlan from '@/components/LaunchPlan';
 import MobileSync from '@/components/MobileSync';
 import Faq from '@/components/Faq';
-import PricingModel from '@/components/PricingModel';
+import Plans from '@/components/Plans';
 import CtaBand from '@/components/CtaBand';
 import { Showcase, LaunchOptions, TechStack } from '@/components/HomeExtras';
 
@@ -33,7 +33,7 @@ export default function HomePage() {
       <LaunchPlan />
       <MobileSync />
       <TechStack />
-      <PricingModel />
+      <Plans compact />
       <Faq />
       <CtaBand />
     </>

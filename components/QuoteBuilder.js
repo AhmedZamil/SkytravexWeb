@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Icon from './Icons';
 import { quoteOptions } from '@/lib/content';
 
-const defaults = ['Enterprise Command Center', 'Travel Distribution Platform', 'Flights', 'GDS'];
+const defaults = ['SkyTravex Connect', 'Flights', 'GDS'];
 
 export default function QuoteBuilder() {
   const [picked, setPicked] = useState(defaults);

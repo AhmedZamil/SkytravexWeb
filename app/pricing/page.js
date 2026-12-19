@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import PageHero from '@/components/PageHero';
 import SectionHead from '@/components/SectionHead';
-import PricingModel from '@/components/PricingModel';
+import Plans from '@/components/Plans';
+import { PlanCompare, PlanRoadmap, ApiPlans, PlanNotes } from '@/components/PlanExtras';
 import QuoteBuilder from '@/components/QuoteBuilder';
 import Faq from '@/components/Faq';
 import CtaBand from '@/components/CtaBand';
@@ -9,7 +10,7 @@ import CtaBand from '@/components/CtaBand';
 export const metadata = {
   title: 'Pricing',
   description:
-    'SkyTravex pricing has three parts: a one-time setup, a flat monthly platform fee and add-on connections. There is no per-ticket fee.',
+    'SkyTravex plans in Bangladeshi taka: Launch from ৳2,50,000, Connect from ৳4,00,000, Command from ৳12,00,000, plus API options. No per-ticket fee.',
 };
 
 const billingFaqs = [
@@ -18,20 +19,24 @@ const billingFaqs = [
     a: 'No. SkyTravex does not charge per ticket and does not take a share of your revenue. Suppliers and payment gateways may charge their own fees under your agreements with them.',
   },
   {
-    q: 'What does the setup cover?',
-    a: 'Configuring your portals, applying your brand and domain, importing agents, setting pricing rules, testing supplier connections and training your team before go-live.',
+    q: 'What does the monthly platform fee cover?',
+    a: 'Hosting, monitoring, updates and the support hours listed in your plan. If your volume needs dedicated infrastructure, that is quoted openly before anything changes.',
   },
   {
-    q: 'How are add-on connections priced?',
-    a: 'Each supplier or payment gateway is quoted once as a connection. You can start with one source and add more when your contracts are ready.',
+    q: 'Who owns the domain?',
+    a: 'You do. Your domain is registered in your name, and the registration and renewal cost is paid at cost.',
   },
   {
-    q: 'What about hosting costs?',
-    a: 'Hosting, monitoring and updates are part of the monthly platform fee. If your volume needs dedicated infrastructure, that is quoted openly before anything changes.',
+    q: 'How does SkyTravex Command billing work?',
+    a: 'Your team and ours agree a road map of five milestones. You pay per milestone, and each one is signed off before the next begins. After go-live you get 3 months of free maintenance, then 12 months of maintenance under an NDA.',
   },
   {
-    q: 'Can we start small?',
-    a: 'Yes. Many agencies begin with flights, the Travel Distribution Platform and the wallet, then switch on visa, hotels or the Digital Travel Commerce Platform later.',
+    q: 'How are supplier and API connections priced?',
+    a: 'Connect includes one of your own purchased APIs: a GDS or NDC connection, or two aggregators. Further connections are priced once, per API, on the pricing page. The supplier’s own API cost is paid at cost.',
+  },
+  {
+    q: 'Can we upgrade later?',
+    a: 'Yes. You can move from Launch to Connect or Command and keep your bookings, agents and data.',
   },
 ];
 
@@ -40,16 +45,20 @@ export default function PricingPage() {
     <>
       <PageHero
         label="Pricing"
-        line="One platform fee."
-        accent="No surprises on the invoice."
-        text="You pay to set up, a flat amount each month, and for the connections you choose. Your ticket volume never changes the bill."
+        line="Pick your plan."
+        accent="Nothing per ticket."
+        text="A one-time setup, a flat monthly platform fee and the connections you choose. All prices are in Bangladeshi taka."
       >
         <Link href="/demo" className="btn btn-primary chase">
           Get a quote
         </Link>
       </PageHero>
 
-      <PricingModel heading={false} cta={false} />
+      <Plans heading={false} />
+      <PlanCompare />
+      <PlanRoadmap />
+      <ApiPlans />
+      <PlanNotes />
 
       <section className="section quote-section" aria-labelledby="quote-title">
         <div className="wrap">
