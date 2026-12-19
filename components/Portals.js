@@ -7,19 +7,19 @@ import Icon from './Icons';
 const tabs = [
   {
     id: 'admin',
-    name: 'Admin back office',
+    name: 'Enterprise Command Center',
     who: 'For owners, finance and the ticketing desk',
     text: 'Approve deposits, set pricing rules, work the ticketing queue and see every agent and booking in one place.',
   },
   {
     id: 'b2b',
-    name: 'B2B agent portal',
+    name: 'Travel Distribution Platform',
     who: 'For partner agents and sub-agencies',
     text: 'Agents search at their own fares, pay from a wallet or credit line, and manage their tickets without calling you.',
   },
   {
     id: 'b2c',
-    name: 'B2C website',
+    name: 'Digital Travel Commerce Platform',
     who: 'For travellers booking direct',
     text: 'A public booking site in your brand, selling the same inventory with online payment. Pick a colour to see it re-skin.',
   },

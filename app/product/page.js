@@ -8,7 +8,7 @@ import { products } from '@/lib/products';
 
 export const metadata = {
   title: 'Platform overview',
-  description: 'The SkyTravex modules: flights, hotels, visa, packages, agent portal, customer website, white label and finance, all on one core.',
+  description: 'The SkyTravex modules: flights, hotels, visa, packages, Travel Distribution Platform, Digital Travel Commerce Platform, Brand-Centric Technology Solutions and Integrated Financial Ecosystem, all on one core.',
 };
 
 export default function ProductIndex() {

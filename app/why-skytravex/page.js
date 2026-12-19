@@ -52,7 +52,7 @@ export default function WhyPage() {
           <SectionHead
             id="channels-title"
             label="Channels"
-            line="B2B, B2C and white label"
+            line="Distribution, Commerce and Brand-Centric solutions"
             accent="are settings, not separate products."
             text="Bookings, tickets, finance and audit are shared. Pricing, credit, branding and service queues are set for each channel."
           />
@@ -60,8 +60,8 @@ export default function WhyPage() {
             <div className="channel-col">
               <span>B2B agents</span>
               <span>Sub-agencies</span>
-              <span>B2C website</span>
-              <span>White-label partners</span>
+              <span>Digital Travel Commerce Platform</span>
+              <span>Brand-Centric partners</span>
             </div>
             <div className="channel-wires" aria-hidden="true">
               <i />

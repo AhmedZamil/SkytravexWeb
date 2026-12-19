@@ -79,7 +79,7 @@ function Launch({ name }) {
         ))}
       </ol>
       <p className="launch-note">
-        {site.demoName} is a live customer booking site running on SkyTravex. The agent portal and admin back office are
+        {site.demoName} is a live customer booking site running on SkyTravex. The Travel Distribution Platform and Enterprise Command Center are
         shown on a call, and our team will contact you to arrange it.
       </p>
       <a href={site.demoUrl} className="btn btn-primary chase">

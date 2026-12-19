@@ -31,7 +31,7 @@ const billingFaqs = [
   },
   {
     q: 'Can we start small?',
-    a: 'Yes. Many agencies begin with flights, the agent portal and the wallet, then switch on visa, hotels or the B2C website later.',
+    a: 'Yes. Many agencies begin with flights, the Travel Distribution Platform and the wallet, then switch on visa, hotels or the Digital Travel Commerce Platform later.',
   },
 ];
 

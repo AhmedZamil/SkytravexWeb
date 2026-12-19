@@ -108,7 +108,7 @@ export default function Dashboard() {
               <i />
               <i />
             </span>
-            <span className="window-title">Admin / Overview</span>
+            <span className="window-title">Command Center / Overview</span>
             <span className="live-tag">
               <i /> Sample data
             </span>

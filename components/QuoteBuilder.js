@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Icon from './Icons';
 import { quoteOptions } from '@/lib/content';
 
-const defaults = ['Admin back office', 'B2B agent portal', 'Flights', 'GDS'];
+const defaults = ['Enterprise Command Center', 'Travel Distribution Platform', 'Flights', 'GDS'];
 
 export default function QuoteBuilder() {
   const [picked, setPicked] = useState(defaults);

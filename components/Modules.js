@@ -96,7 +96,7 @@ export default function Modules() {
       <div className="wrap">
         <SectionHead
           id="modules-title"
-          label="Modules"
+          label="Technology Capabilities"
           line="Twelve modules."
           accent="One shared core."
           text="Switch on what you sell today and add the rest when you are ready. Every module reads and writes the same bookings, wallets and ledger."

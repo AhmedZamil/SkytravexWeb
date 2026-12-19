@@ -33,7 +33,7 @@ export default function AboutPage() {
     <>
       <PageHero
         label="About"
-        line="Travel software from people"
+        line="Travel technology infrastructure from people"
         accent="who build software for a living."
         text={`SkyTravex is a product of ${site.company}, a remote studio that designs, builds and runs web, mobile and cloud products.`}
       >

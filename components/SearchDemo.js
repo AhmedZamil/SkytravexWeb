@@ -52,7 +52,7 @@ export default function SearchDemo() {
               <i />
               <i />
             </span>
-            <span className="window-title">Agent portal / Flight search</span>
+            <span className="window-title">Distribution Platform / Flight search</span>
             <span className="live-tag">
               <i /> Sample data
             </span>

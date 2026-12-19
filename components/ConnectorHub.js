@@ -28,7 +28,7 @@ const tabs = [
       ['Transfers', 'Airport and city'],
       ['Activities', 'Tours and tickets'],
       ['Hotel mapping', 'One listing per property'],
-      ['Your own inventory', 'Loaded in the admin'],
+      ['Your own inventory', 'Loaded in the Command Center'],
     ],
   },
   {

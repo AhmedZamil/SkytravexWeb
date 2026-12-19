@@ -32,7 +32,7 @@ export function Showcase() {
             <li data-reveal style={{ '--i': 2 }}>
               <Icon name="check" size={16} strokeWidth={2.2} />
               <span>
-                <strong>The agent portal and back office</strong> shown on a follow-up call.
+                <strong>The Travel Distribution Platform and Enterprise Command Center</strong> shown on a follow-up call.
               </span>
             </li>
           </ul>
@@ -109,11 +109,11 @@ const ways = [
     name: 'Ready platform',
     best: 'Best for agencies that want to start selling fast',
     text: 'The SkyTravex platform with your brand, your domain and your supplier connections, hosted and maintained for you.',
-    points: ['Admin, agent and customer portals', 'Flat monthly fee', 'Updates included'],
+    points: ['Command Center, Distribution and Commerce platforms', 'Flat monthly fee', 'Updates included'],
   },
   {
     icon: 'brush',
-    name: 'Custom build',
+    name: 'Bespoke Technology Solutions',
     best: 'Best for unusual workflows and larger operators',
     text: `${site.company} extends the platform around the way you work: extra modules, custom reports or a different booking flow.`,
     points: ['Scoped and priced up front', 'Built by the same team', 'You own the configuration'],
@@ -121,7 +121,7 @@ const ways = [
   },
   {
     icon: 'plug',
-    name: 'API access',
+    name: 'Global Connectivity Infrastructure',
     best: 'Best for teams with their own developers',
     text: 'Use the SkyTravex booking, pricing and ledger services from your own website or app through a REST API.',
     points: ['Search, book and ticket', 'Wallet and ledger calls', 'Sandbox for testing'],

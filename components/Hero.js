@@ -12,7 +12,7 @@ export default function Hero() {
       <div className="wrap hero-grid">
         <div className="hero-copy">
           <p className="eyebrow hero-in" style={{ '--i': 0 }}>
-            Travel platform for agencies and OTAs
+            Travel Technology Infrastructure for agencies and OTAs
           </p>
           <h1 id="hero-title">
             <span className="hero-line hero-in" style={{ '--i': 1 }}>
@@ -23,8 +23,8 @@ export default function Hero() {
             </em>
           </h1>
           <p className="lede hero-in" style={{ '--i': 3 }}>
-            SkyTravex gives your agency an admin back office, a B2B agent portal and a branded B2C
-            website. All three share one booking engine, one wallet and one ledger.
+            SkyTravex gives your agency an Enterprise Command Center, a Travel Distribution Platform and a branded
+            Digital Travel Commerce Platform. All three share one Unified Travel Commerce Engine, one wallet and one ledger.
           </p>
           <div className="hero-actions hero-in" style={{ '--i': 4 }}>
             <Link href="/demo" className="btn btn-primary chase">
@@ -42,7 +42,7 @@ export default function Hero() {
           </div>
           <ul className="hero-points hero-in" style={{ '--i': 5 }}>
             <li>
-              <Icon name="check" size={14} strokeWidth={2.2} /> Admin, B2B and B2C portals
+              <Icon name="check" size={14} strokeWidth={2.2} /> Command Center, Distribution and Commerce platforms
             </li>
             <li>
               <Icon name="check" size={14} strokeWidth={2.2} /> GDS, NDC and direct airline connections

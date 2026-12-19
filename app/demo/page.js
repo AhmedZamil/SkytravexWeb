@@ -11,7 +11,7 @@ export const metadata = {
 const agenda = [
   ['Fill in the form', 'Tell us who you are and how you sell. It takes under a minute.'],
   [`Explore ${site.demoName}`, 'Search real routes and see the customer booking journey on a live site.'],
-  ['See the back office', 'We follow up to walk you through the agent portal, pricing rules and the ledger.'],
+  ['See the Enterprise Command Center', 'We follow up to walk you through the Travel Distribution Platform, pricing rules and the ledger.'],
   ['Get your launch plan', 'A dated plan for your suppliers, branding and agents.'],
 ];
 
